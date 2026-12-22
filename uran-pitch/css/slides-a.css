@@ -1,0 +1,40 @@
+/* 1 Cover: the wordmark on kraft, the studio pinned beside it */
+.cover-title { position: absolute; left: 104px; top: 250px; font-weight: 500; }
+.cover-title span { display: block; font: italic 500 380px/0.8 var(--f-display); letter-spacing: -0.04em; }
+.cover-title i { color: var(--oxblood); }
+.cover-title b { display: block; margin: 40px 0 0 18px; font: 500 120px/1 var(--f-display); letter-spacing: -0.01em; color: var(--ink-2); }
+#cover .shot { left: 960px; top: 290px; width: 880px; height: 500px; border: 14px solid var(--card); rotate: 2deg; }
+
+/* 2 Before / after: a grey, rainy print and a bright one */
+:is(#skirts, #customers, #team) .label { left: 0; width: 1920px; text-align: center; }
+#skirts h2 { position: absolute; left: 0; top: 168px; width: 1920px; text-align: center; font-size: 104px; }
+#skirts .side { position: absolute; top: 300px; width: 620px; height: 650px; padding: 22px; border-radius: 30px; background: var(--card); box-shadow: var(--shadow); }
+#skirts .sad { left: 290px; rotate: -2deg; }
+#skirts .happy { left: 1010px; rotate: 2deg; }
+#skirts .shot { position: relative; height: 520px; border-radius: 20px; box-shadow: none; background: #fff; }
+#skirts .shot img { object-position: 50% 0; }
+#skirts .sad .shot { filter: grayscale(0.9) brightness(0.94) contrast(0.9); }
+#skirts .side .tag { display: block; margin-top: 26px; padding: 0; border: 0; text-align: center; text-transform: none; letter-spacing: -0.01em; font: italic 500 40px/1.1 var(--f-display); background: none; color: var(--muted); }
+#skirts .happy .tag { color: var(--oxblood); }
+#skirts .cloud { position: absolute; left: -46px; top: -40px; width: 150px; fill: #ddd3c6; stroke: var(--muted); stroke-width: 4; stroke-linecap: round; }
+#skirts .cloud .drop { fill: none; stroke: var(--muted); stroke-width: 6; animation: rain 1.2s linear infinite; }
+#skirts .spark { position: absolute; right: -40px; top: -44px; width: 116px; fill: var(--gold); stroke: var(--ink); stroke-width: 4; stroke-linejoin: round; animation: twinkle 1.6s ease-in-out infinite alternate; }
+#skirts .next { position: absolute; left: 920px; top: 580px; width: 80px; height: 80px; z-index: 2; border: 6px solid var(--bone); box-sizing: content-box; }
+@keyframes rain { from { transform: translateY(-6px); opacity: 1; } to { transform: translateY(10px); opacity: 0; } }
+@keyframes twinkle { from { transform: rotate(-8deg) scale(0.9); } to { transform: rotate(8deg) scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { #skirts :is(.drop, .spark) { animation: none; } }
+
+/* 3 Why patterns are hard: four researched reasons beside a drafting hand */
+#hard h2 { position: absolute; left: 116px; top: 168px; font-size: 88px; white-space: nowrap; }
+#hard .shot { left: 116px; top: 316px; width: 540px; height: 650px; rotate: -2deg; }
+#hard .shot p { inset: auto 0 0; height: 190px; display: flex; flex-direction: column; justify-content: center; padding: 0 36px; background: var(--ink); color: var(--bone); font: 500 34px/1.1 var(--f-display); }
+#hard .shot br { display: none; }
+#hard .shot span { color: var(--blush); font-size: 46px; font-style: italic; }
+#hard .why { position: absolute; left: 716px; top: 316px; width: 1088px; height: 630px; display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 24px; list-style: none; }
+#hard .why li { position: relative; padding: 30px 38px; border-radius: 28px; background: var(--card); box-shadow: var(--shadow); }
+#hard .why b { display: block; font: 500 120px/0.85 var(--f-display); letter-spacing: -0.04em; color: var(--oxblood); font-variant-numeric: lining-nums; }
+#hard .why h3 { margin-top: 10px; font-size: 36px; line-height: 1; }
+#hard .why p { margin-top: 12px; font: 400 22px/1.4 var(--f-body); color: var(--ink-2); }
+#hard .source { left: auto; right: 116px; bottom: 40px; }
+
+.cover-sub { position: absolute; left: 122px; top: 760px; font: 500 20px/1.4 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2); }

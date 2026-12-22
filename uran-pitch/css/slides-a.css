@@ -24,17 +24,23 @@
 @keyframes twinkle { from { transform: rotate(-8deg) scale(0.9); } to { transform: rotate(8deg) scale(1.08); } }
 @media (prefers-reduced-motion: reduce) { #skirts :is(.drop, .spark) { animation: none; } }
 
-/* 3 Why patterns are hard: four researched reasons beside a drafting hand */
-#hard h2 { position: absolute; left: 116px; top: 168px; font-size: 88px; white-space: nowrap; }
-#hard .shot { left: 116px; top: 316px; width: 540px; height: 650px; rotate: -2deg; }
-#hard .shot p { inset: auto 0 0; height: 190px; display: flex; flex-direction: column; justify-content: center; padding: 0 36px; background: var(--ink); color: var(--bone); font: 500 34px/1.1 var(--f-display); }
-#hard .shot br { display: none; }
-#hard .shot span { color: var(--blush); font-size: 46px; font-style: italic; }
-#hard .why { position: absolute; left: 716px; top: 316px; width: 1088px; height: 630px; display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 24px; list-style: none; }
-#hard .why li { position: relative; padding: 30px 38px; border-radius: 28px; background: var(--card); box-shadow: var(--shadow); }
-#hard .why b { display: block; font: 500 120px/0.85 var(--f-display); letter-spacing: -0.04em; color: var(--oxblood); font-variant-numeric: lining-nums; }
-#hard .why h3 { margin-top: 10px; font-size: 36px; line-height: 1; }
-#hard .why p { margin-top: 12px; font: 400 22px/1.4 var(--f-body); color: var(--ink-2); }
-#hard .source { left: auto; right: 116px; bottom: 40px; }
+/* 3 The main problem: many looks on top, an empty pattern under each one */
+#scarce h2 { position: absolute; left: 116px; top: 172px; font-size: 124px; white-space: nowrap; }
+#scarce h2 .hl { display: inline-block; }
+#scarce .looks { position: absolute; left: 116px; top: 350px; display: flex; gap: 28px; }
+#scarce .looks li { width: 262px; }
+#scarce .looks .shot { position: relative; height: 350px; border-radius: 24px; }
+#scarce .blank { display: block; width: 262px; height: 205px; margin-top: 28px; overflow: visible; opacity: 0; transform: translateY(-24px); transition: opacity 600ms ease, transform 800ms var(--ease); transition-delay: calc(var(--d) * 140ms + 200ms); }
+#scarce h2:has(.visible) ~ .looks .blank { opacity: 1; transform: none; }
+#scarce .blank path { fill: rgba(255, 250, 242, 0.45); stroke: var(--thread); stroke-width: 2.5; stroke-dasharray: 9 8; stroke-linejoin: round; }
+#scarce .blank text { text-anchor: middle; font: italic 500 84px/1 var(--f-display); fill: var(--oxblood); }
+#scarce .so { position: absolute; left: 1330px; top: 350px; width: 474px; height: 583px; padding: 14px 40px; display: flex; flex-direction: column; border-radius: 28px; background: var(--ink); color: var(--bone); box-shadow: var(--shadow); list-style: none; }
+#scarce .so li { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+#scarce .so li + li { border-top: 1px solid rgba(242, 236, 226, 0.18); }
+#scarce .so h3 { font-size: 44px; font-style: italic; color: var(--blush); }
+#scarce .so p { margin-top: 12px; font: 400 24px/1.4 var(--f-body); }
+#scarce .so small { margin-top: 12px; font: 500 15px/1 var(--f-mono); letter-spacing: 0.06em; color: rgba(242, 236, 226, 0.6); }
+#scarce .cap { background: var(--ink); color: var(--bone); }
+@media (prefers-reduced-motion: reduce) { #scarce .blank { transition: none; } }
 
 .cover-sub { position: absolute; left: 122px; top: 760px; font: 500 20px/1.4 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2); }

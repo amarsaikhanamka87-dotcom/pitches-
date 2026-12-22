@@ -13,21 +13,7 @@ window.PITCH_DATA = {
     roles: { designer: null, tailor: null, student: null, hobbyist: null, other: null },
     // People who reached each step at least once.
     funnel: { registration: null, photo_upload: null, measurements_submit: null, generation_success: null, preview_3d: null, pattern_download: null },
-    // "How did you first hear about Uran Studio?"
-    sources: { instagram: null, facebook: null, tiktok: null, friend: null, school: null, other: null },
   },
-  // From each platform's own insights screen. Views, reach and engagement are different measures: never add them up.
-  social: {
-    instagram: {
-      period: 'Эхнээс 2026.12.08', // team's progress notes of 8 Dec
-      paid: null, // true / false
-      views: 2000, // team-reported: 1 reel passed 2,000 views. Replace with the Insights figure and set checked: true
-      viewsNote: '1 reel',
-      checked: false,
-      posts: '2 пост · 1 reel',
-      reach: null, engagement: null, followers: null, profileVisits: null,
-    },
-    facebook: { period: null, paid: null, views: null, viewsNote: '', checked: false, posts: null, reach: null, engagement: null, followers: null, profileVisits: null },
-    tiktok: { period: null, paid: null, views: null, viewsNote: '', checked: false, posts: null, reach: null, engagement: null, followers: null, profileVisits: null },
-  },
+  // Views per platform, given by the team on 2026-12-23. Views are not people: never call the total an audience.
+  social: { instagram: 20000, facebook: 1500, tiktok: 500, total: 22000 },
 };

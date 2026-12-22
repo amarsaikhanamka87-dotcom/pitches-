@@ -74,19 +74,7 @@
     });
   }
 
-  function fillSocialFlags() {
-    document.querySelectorAll('[data-paid]').forEach((slot) => {
-      const paid = data.social[slot.dataset.paid].paid;
-      slot.replaceChildren(isMissing(paid) ? needPill() : document.createTextNode(paid ? 'Төлбөртэй' : 'Органик'));
-    });
-    document.querySelectorAll('[data-check]').forEach((slot) => {
-      slot.hidden = Boolean(data.social[slot.dataset.check].checked);
-    });
-  }
-
   fillNumbers();
   fillRoles();
   fillBars('[data-stage]', 'stage', data.dashboard.funnel);
-  fillBars('[data-source]', 'source', data.dashboard.sources);
-  fillSocialFlags();
 })();

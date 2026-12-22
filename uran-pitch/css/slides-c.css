@@ -28,10 +28,8 @@
 #tech .render { left: 1060px; top: 300px; width: 744px; height: 660px; }
 
 /* Demo: what we will show, the button that opens the studio, and the studio in a browser frame */
-#demo h2 { position: absolute; left: 116px; top: 168px; font-size: 96px; }
-.script { position: absolute; left: 116px; top: 330px; width: 680px; padding: 0; list-style: none; }
-.script li { display: flex; align-items: baseline; gap: 26px; padding: 22px 0; border-top: 1px solid var(--line); font: 500 40px/1.1 var(--f-display); }
-.script b { font: 500 18px/1 var(--f-mono); letter-spacing: 0.12em; color: var(--thread); }
+#demo h2 { position: absolute; left: 116px; top: 330px; width: 700px; font-size: 148px; line-height: 0.95; }
+#demo .open-demo { top: 800px; }
 .open-demo { position: absolute; left: 116px; top: 830px; padding: 24px 44px; border-radius: 999px; background: var(--oxblood); color: var(--bone); text-decoration: none; cursor: pointer; font: italic 500 48px/1 var(--f-display); box-shadow: 0 24px 40px -20px rgba(107, 29, 38, 0.7); }
 .browser { position: absolute; left: 860px; top: 290px; width: 944px; height: 640px; overflow: hidden; border-radius: 22px; background: var(--ink); box-shadow: var(--shadow); }
 .browser .chrome-bar { display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 22px; background: var(--ink-card); color: rgba(242, 236, 226, 0.6); font: 500 15px/1 var(--f-mono); }
